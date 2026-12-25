@@ -9,3 +9,7 @@ target/
 .settings/
 .env
 application-local.properties
+
+**/data/*.db
+*.mv.db
+*.trace.db

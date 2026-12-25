@@ -3,7 +3,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>3.5.3</version>
+    <version>3.5.16</version>
     <relativePath/>
   </parent>
   <groupId>dev.manoj</groupId>
@@ -14,5 +14,6 @@
   <modules>
     <module>projects/employee-core</module>
     <module>projects/student-api</module>
+    <module>projects/employee-api</module>
   </modules>
 </project>

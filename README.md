@@ -2,7 +2,13 @@
 
 <div align="center">
 
-**Java 17** &nbsp; / &nbsp; **Maven** &nbsp; / &nbsp; **7 lessons** &nbsp; / &nbsp; **2 labs** &nbsp; / &nbsp; **12 tests**
+[![Checks](https://github.com/ManojMohite2002/Spring-Framework-Learning/actions/workflows/spring.yml/badge.svg)](https://github.com/ManojMohite2002/Spring-Framework-Learning/actions/workflows/spring.yml) &nbsp; **Spring Boot / Maven** &nbsp; · &nbsp; [**Explore the expanded guide →**](GUIDE.md)
+
+</div>
+
+<div align="center">
+
+**Java 17** &nbsp; / &nbsp; **Maven** &nbsp; / &nbsp; **17 topics** &nbsp; / &nbsp; **3 labs** &nbsp; / &nbsp; **16 tests**
 
 [Roadmap](ROADMAP.md) · [Exercises](exercises/README.md) · [Annotation guide](resources/README.md) · [Add a lesson](CONTRIBUTING.md)
 
@@ -14,15 +20,17 @@
 
 **What happens when a request arrives?** Open the [student API](projects/student-api/README.md), create a record and follow its address through the API.
 
-From the repository root with JDK 17 and Maven 3.9, run both labs with one command. The first build downloads dependencies.
+From the repository root with JDK 17 and Maven 3.9, run all labs with one command. The first build downloads dependencies.
 
 ```sh
 mvn test
 ```
 
-Expect three employee tests and nine student tests. No database or credentials are needed.
+Expect three employee tests and nine student tests plus four employee API tests. No database or credentials are needed.
 
 ## Learning path
+
+[Employee management with H2, JPA, access roles and Swagger](projects/employee-api/README.md) · [All topics](ROADMAP.md)
 
 | Module | Lesson | Investigation |
 | :-- | :-- | :-- |
@@ -45,4 +53,14 @@ flowchart LR
  E --> F[201 Created + Location]
 ```
 
-These labs revisit my [Spring Core](https://github.com/ManojMohite2002/Spring-Core) and [Spring Boot](https://github.com/ManojMohite2002/Spring-Boot) exercises with new examples and tests. Continue from [Java Learning](https://github.com/ManojMohite2002/Java-Learning) if you need a refresher on objects or collections.
+These labs revisit my Spring Core and Spring Boot exercises with new examples and tests. Continue from [Java Learning](https://github.com/ManojMohite2002/Java-Learning) if you need a refresher on objects or collections.
+
+## Learning library
+
+[Java Learning](https://github.com/ManojMohite2002/Java-Learning) · [Web Development Learning](https://github.com/ManojMohite2002/Web-Development-Learning) · [JavaScript Mini Projects](https://github.com/ManojMohite2002/JavaScript-Mini-Projects) · [SQL Learning](https://github.com/ManojMohite2002/SQL-Learning) · [Computer Science Fundamentals](https://github.com/ManojMohite2002/Computer-Science-Fundamentals)
+
+[Manoj Mohite](https://github.com/ManojMohite2002) · [NetSuite field notes](https://github.com/ManojMohite2002/NetSuite-Learning)
+
+### Credits and reuse
+
+This collection contains AI-assisted teaching examples and exercises revisiting earlier personal projects. It uses fictional scenarios. The [MIT License](LICENSE-CODE.txt) applies to original source code, tests and scripts only. Standalone lessons, prose, datasets and artwork are excluded. Dependencies retain their own licenses.
