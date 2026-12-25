@@ -1,0 +1,19 @@
+POST http://127.0.0.1:8080/students
+Content-Type: application/json
+
+{"name":"Asha"}
+
+###
+GET http://127.0.0.1:8080/students
+
+### Replace 1 with the ID returned by POST
+GET http://127.0.0.1:8080/students/1
+
+###
+DELETE http://127.0.0.1:8080/students/1
+
+### Expect 400
+POST http://127.0.0.1:8080/students
+Content-Type: application/json
+
+{"name":" "}

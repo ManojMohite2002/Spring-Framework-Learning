@@ -1,0 +1,11 @@
+*.class
+out/
+bin/
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.env
+application-local.properties
